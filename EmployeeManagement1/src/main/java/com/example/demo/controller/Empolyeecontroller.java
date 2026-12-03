@@ -19,7 +19,7 @@ public class Empolyeecontroller {
 	@Autowired
 	Empolyeeservice ee;
 	
-	@PostMapping("amp")
+	@PostMapping("ppppp")
 	public ResponseEntity addempoyee(@RequestBody Employee emp)
 	{
 		
